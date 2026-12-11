@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://p27ycmru3ief"
+path="res://.godot/imported/Super15White.fnt-0d6782eefad5847d207d8d44e85469fc.fontdata"
+
+[deps]
+
+source_file="res://addons/pixel-fonts/Super15White.fnt"
+dest_files=["res://.godot/imported/Super15White.fnt-0d6782eefad5847d207d8d44e85469fc.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=1

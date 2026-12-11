@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://bbe2llu3aqlv4"
+path="res://.godot/imported/Super15Black.fnt-c086ac4c33aba011fd47f5adc8f3e2be.fontdata"
+
+[deps]
+
+source_file="res://addons/pixel-fonts/Super15Black.fnt"
+dest_files=["res://.godot/imported/Super15Black.fnt-c086ac4c33aba011fd47f5adc8f3e2be.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=1
